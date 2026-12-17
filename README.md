@@ -55,13 +55,6 @@ A simple PHP + MySQL food ordering web app built as a team project. Customers ca
    ```
 5. Upload the project files to your web host (or run locally with XAMPP/MAMP), and visit `index.php`.
 
-## Security Note
-
-`db.php` holds real database credentials. Don't commit real credentials to a public repository. If this project is ever public, rotate the database password and keep `db.php` out of version control (for example via `.gitignore`), or load the values from environment variables instead.
-
-## Known Limitations
-
-- `menu.php` is an early, separate attempt at a menu browsing page using a different (PDO-based, normalized) schema than the rest of the app. It isn't linked from the navigation and won't run as-is against `schema.sql`.
 
 ## License
 
