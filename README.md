@@ -32,7 +32,7 @@ A simple PHP + MySQL food ordering web app built as a team project. Customers ca
 ├── admin.php              # Admin login, menu management, order status updates
 ├── cart.php               # Cart view, checkout, and order placement
 ├── index.php              # Homepage and main menu listing
-├── menu.php               # Standalone menu browse/search prototype (not linked from the main nav — see Known Limitations)
+├── menu.php               # Standalone menu browse/search
 ├── db.php                 # Database connection settings
 ├── schema.sql             # Database schema and starter menu data
 ├── assets/css/style.css   # Custom styles on top of Bootstrap
