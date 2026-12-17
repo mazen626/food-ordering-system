@@ -45,7 +45,7 @@ A simple PHP + MySQL food ordering web app built as a team project. Customers ca
 
 1. Clone this repository.
 2. Create a MySQL database on your host.
-3. Import `schema.sql` into that database (via phpMyAdmin's SQL tab, or `mysql -u user -p database_name < schema.sql`). If your hosting doesn't allow `CREATE DATABASE`/`USE` directly from SQL, create the database first through your host's control panel, then run the rest of the file inside it.
+3. Import `schema.sql` into that database (via phpMyAdmin's SQL tab, or `mysql -u user -p database_name < schema.sql`). If infintyfree doesn't allow `CREATE DATABASE`/`USE` directly from SQL(it doesn't for free accounts), create the database first through your host's control panel, then run the rest of the file inside it.
 4. Edit `db.php` with your own database host, username, password, and database name:
    ```php
    $db_host = "your_host_here";
