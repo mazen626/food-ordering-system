@@ -1,0 +1,151 @@
+/* Basic custom styles complementing Bootstrap 5 */
+:root {
+    --brand-primary: #e65100;
+    --brand-primary-dark: #bf360c;
+    --brand-accent: #ff9800;
+    --surface-light: #fff8f3;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--brand-primary) !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--brand-primary) !important;
+}
+
+/* Buttons */
+.btn-brand {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: var(--brand-primary-dark);
+    border-color: var(--brand-primary-dark);
+    color: #fff;
+}
+
+.btn-outline-brand {
+    color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    font-weight: 600;
+}
+
+.btn-outline-brand:hover {
+    background-color: var(--brand-primary);
+    color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+    border-bottom: 1px solid #f5d6b8;
+    padding: 4.5rem 0;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(230, 81, 0, 0.12);
+    color: var(--brand-primary-dark);
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 50rem;
+    margin-bottom: 1rem;
+}
+
+.hero-card {
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+/* Feature Cards */
+.feature-card {
+    border: none;
+    border-radius: 0.85rem;
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background-color: var(--surface-light);
+    color: var(--brand-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+/* Menu Table / Section */
+.menu-card {
+    border: none;
+    border-radius: 0.85rem;
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+.menu {
+    scroll-margin-top: 90px;
+}
+
+.badge-category {
+    background-color: var(--surface-light);
+    color: var(--brand-primary-dark);
+    font-weight: 600;
+}
+
+/* Footer */
+.site-footer {
+    flex-shrink: 0;
+    background-color: #212529;
+    color: #adb5bd;
+}
+
+.site-footer a {
+    color: #dee2e6;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--brand-accent);
+}
